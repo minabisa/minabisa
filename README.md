@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mina Bisa 👋
 
-<!--
-**minabisa/minabisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior DevOps Engineer focused on Cloud Infrastructure, CI/CD automation, and containerized deployments.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+AWS • Terraform • Docker • Kubernetes • Jenkins • Ansible • GitHub Actions • Linux • Prometheus • Grafana
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+- AWS Infrastructure Automation with Terraform
+- CI/CD Pipeline with Jenkins and Docker
+- Kubernetes Deployment on EKS
+- Dockerized Nginx and Flask Applications
+
+## 📫 Connect
+LinkedIn: https://linkedin.com/in/mina-bisa
