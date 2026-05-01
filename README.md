@@ -13,3 +13,8 @@ AWS • Terraform • Docker • Kubernetes • Jenkins • Ansible • GitHub A
 
 ## 📫 Connect
 LinkedIn: https://linkedin.com/in/mina-bisa
+
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-purple)
+![Docker](https://img.shields.io/badge/Docker-Container-blue)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-blue)
