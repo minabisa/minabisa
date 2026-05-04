@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mina Bisa</h1>
 <h3 align="center">DevOps Engineer | AWS | Kubernetes | Terraform | GitOps</h3>
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=DevOps%20Engineer&fontSize=40&fontColor=ffffff)
+   ![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=DevOps%20Engineer&fontSize=40&fontColor=ffffff)
 
 ---
 
@@ -62,11 +62,6 @@
 
 🔗 https://github.com/minabisa/devops-aws-terraform-jenkins-pipeline
 
----
-
-## 📊 GitHub Activity
-
-![GitHub Streak](https://streak-stats.demolab.com?user=minabisa&theme=tokyonight)
 ---
 
 ## 📜 Certifications
