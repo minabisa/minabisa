@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mina Bisa</h1>
 <h3 align="center">DevOps Engineer | AWS | Kubernetes | Terraform | GitOps</h3>
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=DevOps%20Engineer&fontSize=40&fontColor=ffffff)
+![banner](https://capsule-render.vercel.app/api?  type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=DevOps%20Engineer&fontSize=40&fontColor=ffffff)
 
 ---
 
@@ -65,9 +65,10 @@
 ---
 
 ## 📊 GitHub Stats
-![Mina's GitHub stats](https://github-readme-stats.vercel.app/api?username=minabisa&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=minabisa&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=minabisa&show_icons=true&theme=tokyonight&cache_seconds=1800)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=minabisa&layout=compact&theme=tokyonight&cache_seconds=1800)
 
 ---
 
