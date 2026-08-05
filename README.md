@@ -1,22 +1,24 @@
 <div align="center">
 
-# Hi there, I'm Mina Bisa 👋
+# 👋 Hi, I'm Mina Bisa
 
-### DevOps Engineer | Cloud Engineer | Platform Engineer
+### DevOps Engineer • Cloud Engineer • Platform Engineer
 
-Passionate about building secure, automated, and scalable cloud-native infrastructure using modern DevOps, Kubernetes, and GitOps practices.
+Building secure, automated, and cloud-native platforms with Kubernetes, GitOps, DevSecOps, and AWS.
 
 <p>
 
 <a href="https://github.com/minabisa">
-<img src="https://img.shields.io/badge/GitHub-minabisa-black?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GitHub-minabisa-181717?style=for-the-badge&logo=github">
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+<a href="https://www.linkedin.com/in/mina-bisa">
+<img src="https://img.shields.io/badge/LinkedIn-Mina%20Bisa-0A66C2?style=for-the-badge&logo=linkedin">
 </a>
 
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=minabisa&style=for-the-badge&color=blue"/>
 
 </div>
 
@@ -24,85 +26,91 @@ Passionate about building secure, automated, and scalable cloud-native infrastru
 
 # 🚀 About Me
 
-- ☁️ AWS Cloud Engineer
+I enjoy designing and automating cloud infrastructure, Kubernetes platforms, and secure CI/CD pipelines.
+
+My primary interests include:
+
+- ☁️ AWS Cloud
 - ☸️ Kubernetes & Amazon EKS
-- 🚀 DevOps & GitOps
-- 🔒 DevSecOps Automation
-- 🏗️ Infrastructure as Code (Terraform)
-- ⚙️ CI/CD Pipelines
-- 🐳 Docker & Containerization
-- 📈 Monitoring & Observability
+- 🚀 GitOps
+- 🔒 DevSecOps
+- 🏗 Infrastructure as Code
+- ⚙️ CI/CD Automation
+- 🐳 Containers
+- 📈 Observability
 - 🐧 Linux Administration
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-### Cloud
+## Cloud
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+<p>
+<img src="https://skillicons.dev/icons?i=aws"/>
+</p>
 
-### Infrastructure
+## Infrastructure as Code
 
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible)
+<p>
+<img src="https://skillicons.dev/icons?i=terraform,ansible"/>
+</p>
 
-### Containers
+## Containers & Kubernetes
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm)
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes"/>
+<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white"/>
+<img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/>
+</p>
 
-### CI/CD
+## CI/CD
 
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo)
+<p>
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions"/>
+</p>
 
-### Security
+## Monitoring & Security
 
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge)
+<p>
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white"/>
+<img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
+</p>
 
-### Monitoring
+## Programming
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana)
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,bash,git"/>
+</p>
 
 ---
 
 # 🚀 Featured Projects
 
----
+## 🛡️ Spring Boot DevSecOps Pipeline
 
-## 🛡️ Spring Boot DevSecOps Pipeline (AWS EKS)
+Enterprise DevSecOps CI/CD platform using:
 
-Enterprise DevSecOps platform implementing a secure CI/CD pipeline from code commit to Kubernetes deployment.
-
-### Highlights
-
-- Terraform Infrastructure
+- Terraform
 - Jenkins Controller & Agent
-- SonarQube SAST
-- OWASP Dependency Check
+- SonarQube (SAST)
+- OWASP Dependency-Check (SCA)
 - Trivy Image Scanning
 - Docker
+- Argo CD
 - Amazon EKS
-- Argo CD GitOps
-- Kubernetes Rolling Deployment
+- GitOps
 
-**Repository**
-
-https://github.com/minabisa/springboot-devsecops-pipeline
+🔗 https://github.com/minabisa/springboot-devsecops-pipeline
 
 ---
 
 ## ☁️ End-to-End DevOps GitOps Platform
 
-Production-style cloud platform deployed on Amazon EKS.
-
-### Highlights
+Cloud-native platform on Amazon EKS featuring:
 
 - Terraform
 - Ansible
@@ -111,121 +119,146 @@ Production-style cloud platform deployed on Amazon EKS.
 - Argo CD
 - Prometheus
 - Grafana
-- GitOps Workflow
+- GitOps automation
 
-**Repository**
-
-https://github.com/minabisa/end-to-end-devops-gitops-platform
+🔗 https://github.com/minabisa/end-to-end-devops-gitops-platform
 
 ---
 
 ## 🚀 GitOps Platform
 
-GitOps platform automating Kubernetes deployments using Argo CD.
+Production-style GitOps deployment platform.
 
-### Highlights
+**Highlights**
 
-- Kubernetes
-- GitOps
 - Amazon EKS
+- Argo CD
 - Helm
 - Docker
-- Argo CD
+- Kubernetes
 
-**Repository**
-
-https://github.com/minabisa/gitops-platform
+🔗 https://github.com/minabisa/gitops-platform
 
 ---
 
 ## 🔒 Kubernetes Policy as Code
 
-Policy enforcement and governance using Kyverno on Amazon EKS.
+Kubernetes governance using Kyverno.
 
-### Highlights
+**Highlights**
 
 - Kyverno
 - Terraform
 - Helm
 - Argo CD
-- Kubernetes Security
 - Amazon EKS
 
-**Repository**
-
-https://github.com/minabisa/eks-kyverno-policy-as-code
+🔗 https://github.com/minabisa/eks-kyverno-policy-as-code
 
 ---
 
 ## 🔍 Kubernetes Troubleshooting Lab
 
-Hands-on production troubleshooting scenarios covering real Kubernetes incidents.
+Hands-on production troubleshooting scenarios.
 
-### Highlights
+Topics include:
 
 - CrashLoopBackOff
-- ImagePullBackOff
-- DNS Issues
-- Persistent Volumes
+- DNS
 - Networking
+- Storage
 - Scheduling
-- Observability
 - Linux Debugging
+- Observability
 
-**Repository**
-
-https://github.com/minabisa/kubernetes-troubleshooting-lab
-
----
-
-## 🌐 Kubernetes Deployment with Helm & Ingress
-
-Deploying a Flask application to Amazon EKS using Helm Charts and NGINX Ingress Controller.
-
-### Highlights
-
-- Helm
-- NGINX Ingress
-- Docker
-- Flask
-- Kubernetes
-- Amazon EKS
-
-**Repository**
-
-https://github.com/minabisa/eks-helm-ingress-flask-deployment
+🔗 https://github.com/minabisa/kubernetes-troubleshooting-lab
 
 ---
 
-# 📈 Current Focus
+## 🌐 Helm & Ingress Deployment
 
-- Platform Engineering
-- GitOps
-- Kubernetes Security
-- Cloud Native Technologies
-- DevSecOps
-- Infrastructure Automation
-- AWS
+Deploying a Flask application on Amazon EKS using Helm Charts and NGINX Ingress.
+
+🔗 https://github.com/minabisa/eks-helm-ingress-flask-deployment
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=minabisa&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=minabisa&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minabisa&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minabisa&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=minabisa&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=minabisa&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
 
 </p>
 
 ---
 
-# 🤝 Let's Connect
+# 🎯 Current Focus
 
-- GitHub: https://github.com/minabisa
-- LinkedIn: https://www.linkedin.com/in/mina-bisa
+- Platform Engineering
+- Amazon EKS
+- GitOps
+- Kubernetes Security
+- DevSecOps
+- Infrastructure Automation
+- Cloud Native Technologies
 
 ---
 
-⭐ Thank you for visiting my profile!
+# 📈 What I'm Building
+
+✔ Secure CI/CD Pipelines
+
+✔ Kubernetes Platforms
+
+✔ GitOps Automation
+
+✔ Infrastructure as Code
+
+✔ AWS Cloud Solutions
+
+✔ Container Security
+
+✔ Production Monitoring
+
+✔ Cloud-Native Applications
+
+---
+
+# 🤝 Connect With Me
+
+<p>
+
+<a href="https://github.com/minabisa">
+GitHub
+</a>
+
+•
+
+<a href="https://www.linkedin.com/in/mina-bisa">
+LinkedIn
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
